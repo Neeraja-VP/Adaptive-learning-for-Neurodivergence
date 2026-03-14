@@ -1,0 +1,7 @@
+{
+  "name": "Copy of NeuroAdapt: Intelligent Learning Platform",
+  "description": "An adaptive learning platform for neurodivergent students featuring AI-driven personalization, webcam-based attention detection, and sensory-friendly UI modes.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
